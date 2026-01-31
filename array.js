@@ -1,0 +1,10 @@
+let menu = [2,33,56,66,99,55,77,88,90];
+// console.log(menu);
+console.log(typeof menu);
+console.log(menu.length);
+menu[0] = 1000;
+console.log(menu);
+menu .push(5000);
+console.log(menu);
+let third = menu[2];
+console.log(third);
